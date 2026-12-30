@@ -1,0 +1,9 @@
+*
+!.gitignore
+!README.md
+!*.py
+!conferidas.csv
+!candidatas.csv
+tmp/
+outros/
+venv/
