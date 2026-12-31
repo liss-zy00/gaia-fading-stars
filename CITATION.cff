@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Gaia DR4 fading and brightening stars: a search of 403 million light curves"
+message: "If you use this work, please cite this repository and ESA Gaia DR4."
+type: software
+authors:
+  - alias: Lizzy
+repository-code: "https://github.com/liss-zy00/gaia-fading-stars"
+license: MIT
+date-released: 2026-12-30

@@ -1,9 +1,11 @@
 *
 !.gitignore
 !README.md
-!*.py
-!conferidas.csv
-!candidatas.csv
-tmp/
-outros/
-venv/
+!LICENSE
+!CITATION.cff
+!code/
+!code/*.py
+!results/
+!results/*.csv
+!figures/
+!figures/*.png
