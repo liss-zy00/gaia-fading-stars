@@ -11,3 +11,5 @@
 !figures/*.png
 !docs/
 !docs/*
+!docs/pt/
+!docs/pt/*
