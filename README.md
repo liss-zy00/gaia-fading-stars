@@ -1,6 +1,6 @@
 # Gaia DR4 fading and brightening stars
 
-**We searched the 403 million stars with variability summaries in Gaia DR4 for steady stars that suddenly fade or brighten. After removing known variables and Gaia alerts, 222 fading and 61 brightening stars remain. Among them: four brightenings shaped like gravitational lensing that we did not find in any list, and a pair of stars that eclipse each other every few years.**
+**We searched the 403 million stars with variability summaries in Gaia DR4 for steady stars that suddenly fade or brighten. After removing known variables and Gaia alerts, 222 fading and 61 brightening stars remain. Among them: a lens-like brightening that we did not find in any list, and a pair of stars that eclipse each other every few years.**
 
 ![Four lens-like events, a weighed lens and a rare eclipse](figures/events.png)
 
@@ -8,27 +8,29 @@
 
 Seen on 30 December 2026.
 
-**1. Four lens-like brightenings not found in other lists.** Each one brightens once, returns to normal and keeps its colour, as when an unseen object passes in front of a star.
+**1. Four lens-like brightenings, one of them not found in other lists.** Each one brightens once, returns to normal and keeps its colour, as when an unseen object passes in front of a star.
 
-| Gaia DR4 source | RA, Dec (deg) | G | Peak | Largest change seen (mag) |
-|---|---|---|---|---|
-| 4485000361691546880 | 274.3018, +12.8874 | 18.6 | Nov 2017 | 2.8 |
-| 5822053608267884416 | 239.4164, −67.4419 | 18.4 | Jul 2015 | 1.3 |
-| 6029158060858058240 | 256.9125, −29.0505 | 16.4 | mid 2017 | 1.1, seen on two visits only |
-| 4097904476963000576 | 276.8629, −15.6587 | 18.6 | early 2015 | 1.4 |
+| Gaia DR4 source | RA, Dec (deg) | G | Peak | Largest change seen (mag) | Gaia's own classifier |
+|---|---|---|---|---|---|
+| **4485000361691546880** | 274.3018, +12.8874 | 18.6 | Nov 2017 | 2.8 | no class given |
+| 5822053608267884416 | 239.4164, −67.4419 | 18.4 | Jul 2015 | 1.3 | microlensing (99.9%) |
+| 6029158060858058240 | 256.9125, −29.0505 | 16.4 | mid 2017 | 1.1, seen on two visits only | microlensing (99.9%) |
+| 4097904476963000576 | 276.8629, −15.6587 | 18.6 | early 2015 | 1.4 | microlensing (99.9%) |
 
-They are not in the Gaia DR4 lensing table, the Gaia alerts, the KMTNet lists of 2015 to 2019, or the open lists we checked. The OGLE server was offline, so OGLE may have the last two.
+None is in the Gaia DR4 lensing table (`vari_microlensing`), the Gaia alerts, or the KMTNet lists of 2015 to 2019. But the Gaia DR4 classifier (`vari_classifier_result`) already labels three of them as microlensing, and [an earlier note on Zenodo](https://doi.org/10.5281/zenodo.25235054) examined the last one. For 4485000361691546880 we found no earlier report. A large rise with few visits can also be a nova-like outburst, so it needs checking. The OGLE server was offline.
+
+> **Correction, 31 December 2026.** An earlier version of this page said that all four were missing from other lists.
 
 **2. A lens weighed again, independently.** Gaia DR4 5347192265877799168 brightened 4.7 times in 2018. Its light curve and its tiny shift on the sky (Einstein radius 1.51 ± 0.13 mas, 11σ) give a lens of **0.69 ± 0.07 solar masses** that adds little or no light, probably a white dwarf. The same test on 25 neighbouring stars gives nothing above 2.6σ. This event was [already reported on SkyDex](https://skydex.org/gaia-dr4-5347192265877799168) with 0.73 (0.60 to 0.88) solar masses. We found it separately, and the two results agree.
 
 **3. A rare eclipse.** Gaia DR4 1853788978241961088 (320.6399, +32.6063, G = 17.6) faded by 0.56 mag for 3.3 days on 24 August 2017. ZTF shows a second one, 0.35 mag deep, on 29 September 2022. The gap is 1,862 days, so the period is that, half of it, or a value for which the two eclipses are different (about 1,241 or 3,724 days). **An eclipse is expected near 5 November 2027** if the period is 1,862 or 931 days.
 
-**4. Two stars with new hot dust** have their own page: [planet-collision-candidate](https://github.com/liss-zy00/planet-collision-candidate).
+**4. Two stars with new hot dust** have their own page: [planet-collision-candidate](https://github.com/liss-zy00/planet-collision-candidate). One of them, J2309+5610, was first published by [L. Flink](https://doi.org/10.5281/zenodo.25562509).
 
 ## Compare with other searches
 
 - **Fading stars:** the [catalogue by Frostbyrne](https://github.com/Frostbyrne/gaia-dr4-fading-stars) came first, with 76 checked stars and tests of how many it misses. 148 of our 222 are on its automatic list. Use it as the main reference. Of the other 74, four are in other public lists: two as supernovae, one as a transient and one as an eclipsing pair. The column `other_lists` marks them. We found no earlier list for the remaining 70.
-- **Brightening stars:** 15 of our 61 are in other public lists, mainly [SkyDex](https://github.com/dexes-org/skydex), the [Peyton survey](https://github.com/ogienet/peyton-survey) and lists of known lensing events. They are marked too. We searched GitHub for all 283 stars by their Gaia number.
+- **Brightening stars:** 18 of our 61 are in other public lists, mainly [SkyDex](https://github.com/dexes-org/skydex), the [Peyton survey](https://github.com/ogienet/peyton-survey) and lists of known lensing events. They are marked too. We searched GitHub for all 283 stars by their Gaia number. Zenodo was searched only for the stars named in the findings.
 
 ## Find what you need
 
