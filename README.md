@@ -27,8 +27,8 @@ They are not in the Gaia DR4 lensing table, the Gaia alerts, the KMTNet lists of
 
 ## Compare with other searches
 
-- **Fading stars:** the [catalogue by Frostbyrne](https://github.com/Frostbyrne/gaia-dr4-fading-stars) came first, with 76 checked stars and tests of how many it misses. 148 of our 222 are on its automatic list. Use it as the main reference. The other 74 are marked in our table.
-- **Brightening stars:** 11 of our 61 were listed by [SkyDex](https://github.com/dexes-org/skydex) or the [Peyton survey](https://github.com/ogienet/peyton-survey). They are marked too.
+- **Fading stars:** the [catalogue by Frostbyrne](https://github.com/Frostbyrne/gaia-dr4-fading-stars) came first, with 76 checked stars and tests of how many it misses. 148 of our 222 are on its automatic list. Use it as the main reference. Of the other 74, four are in other public lists: two as supernovae, one as a transient and one as an eclipsing pair. The column `other_lists` marks them. We found no earlier list for the remaining 70.
+- **Brightening stars:** 15 of our 61 are in other public lists, mainly [SkyDex](https://github.com/dexes-org/skydex), the [Peyton survey](https://github.com/ogienet/peyton-survey) and lists of known lensing events. They are marked too. We searched GitHub for all 283 stars by their Gaia number.
 
 ## Find what you need
 
