@@ -9,3 +9,5 @@
 !results/*.csv
 !figures/
 !figures/*.png
+!docs/
+!docs/*

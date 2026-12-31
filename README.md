@@ -2,6 +2,8 @@
 
 **We searched the 403 million stars with variability summaries in Gaia DR4 for steady stars that suddenly fade or brighten. After removing known variables and Gaia alerts, 222 fading and 61 brightening stars remain. Among them: a lens-like brightening that we did not find in any list, and a pair of stars that eclipse each other every few years.**
 
+**[Open the interactive sky atlas](https://liss-zy00.github.io/gaia-fading-stars/)** (in Portuguese): all 283 stars on a map, each with its light curve.
+
 ![Four lens-like events, a weighed lens and a rare eclipse](figures/events.png)
 
 ## Findings
